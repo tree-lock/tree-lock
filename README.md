@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/github/followers/tree-lock?style=flat-square&color=7C3AED&label=Followers&logo=github" alt="followers" />
 </p>
 
-I'm **Tree**, a frontend-focused full-stack engineer with **3+ years** of experience building web applications in TypeScript. I build AI chat and storytelling tools with **React, Next.js and Node.js** for readers and creators across eight languages.
+I'm **Tree**, a frontend-focused full-stack engineer with **5 years of software development experience**. I build AI chat and storytelling tools with **TypeScript, React, Next.js and Node.js** for readers and creators across eight languages.
 
 ## Recent work
 

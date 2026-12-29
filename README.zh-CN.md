@@ -11,7 +11,7 @@
   <img src="https://img.shields.io/github/followers/tree-lock?style=flat-square&color=7C3AED&label=Followers&logo=github" alt="关注者" />
 </p>
 
-我是 **Tree**，一名偏前端的全栈工程师，有 **3 年以上 Web 开发经验**，主力语言是 TypeScript。目前主要用 **React、Next.js 和 Node.js** 开发 AI 对话与故事创作工具，产品支持 8 种语言。
+我是 **Tree**，一名偏前端的全栈工程师，有 **5 年开发经验**，主力语言是 TypeScript。目前主要用 **React、Next.js 和 Node.js** 开发 AI 对话与故事创作工具，产品支持 8 种语言。
 
 ## 近期工作
 
