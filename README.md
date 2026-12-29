@@ -11,12 +11,13 @@
   <img src="https://img.shields.io/github/followers/tree-lock?style=flat-square&color=7C3AED&label=Followers&logo=github" alt="followers" />
 </p>
 
-I'm **Tree**, a frontend-focused full-stack engineer with **5 years of software development experience**. I build AI chat and storytelling tools with **TypeScript, React, Next.js and Node.js** for readers and creators across eight languages.
+I'm **Tree**, a frontend-focused full-stack engineer with **5 years of software development experience**. I build AI chat and storytelling tools in **TypeScript**, using **React, Next.js and Node.js** for the web and **React Native** for iOS and Android. The product supports eight languages.
 
 ## Recent work
 
 - **Streaming chat.** I built a Next.js server layer that checks access, streams replies over Server-Sent Events (SSE) and passes cancellations upstream. If the connection drops, the client checks the conversation history and resumes the reply without resending the prompt or erasing text already on screen.
 - **Long conversations.** I implemented a virtualized message list for both one-on-one and group chats. It keeps the reader’s place as older messages load above and new replies stream in below.
+- **React Native on iOS and Android.** On Android, I tuned FlashList’s row height estimates for text, images and video to reduce jumps as chats load. On iOS, I fixed a layout issue that let the keyboard cover the text field when users switched input methods.
 - **Image and video generation.** I added retry and recovery flows for media generation and batched status checks. With five images generating at once, the browser made **81% fewer polling requests** in 60 seconds (105 down to 20). These are medians from three local Playwright runs against a production build with a simulated backend.
 - **Cross-tab notifications.** I used Web Locks and BroadcastChannel so tabs signed in to the same account can share one notification stream. If the tab holding the connection closes, another takes over.
 
@@ -39,7 +40,7 @@ One test switches chats while the AI is preparing a reply, then simulates a reco
 
 ## Other tools and interests
 
-- **Web and mobile** · Vue, Nuxt, React Native, TanStack Query, Tailwind CSS, Vite
+- **Web and mobile** · Vue, Nuxt, React Native, FlashList, TanStack Query, Tailwind CSS, Vite
 - **Backend and data** · NestJS, Express, Bun, PostgreSQL, MySQL, MongoDB, Redis, Prisma, Drizzle, tRPC
 - **Delivery** · Docker, Linux, GitHub Actions, Vercel, AWS
 - **Outside work** · Solidity and Foundry, smart home automation, building PCs

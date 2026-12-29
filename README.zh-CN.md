@@ -11,12 +11,13 @@
   <img src="https://img.shields.io/github/followers/tree-lock?style=flat-square&color=7C3AED&label=Followers&logo=github" alt="关注者" />
 </p>
 
-我是 **Tree**，一名偏前端的全栈工程师，有 **5 年开发经验**，主力语言是 TypeScript。目前主要用 **React、Next.js 和 Node.js** 开发 AI 对话与故事创作工具，产品支持 8 种语言。
+我是 **Tree**，一名偏前端的全栈工程师，有 **5 年开发经验**，主力语言是 TypeScript。我参与开发的 AI 对话与故事创作工具支持 8 种语言。Web 端主要用 **React、Next.js 和 Node.js**，iOS 和 Android 端用 **React Native**。
 
 ## 近期工作
 
 - **流式对话与断线恢复** · 在 Next.js 服务端实现访问权限校验、SSE 流式转发和取消信号传递。断线后，客户端先核对会话历史，再续接回复，保留已显示的文字，避免重复发送用户输入。
 - **长对话滚动体验** · 为单聊和群聊实现虚拟消息列表。用户上滑翻阅历史时，列表顶部加载旧消息、底部逐字显示新回复，都能保持当前阅读位置。
+- **React Native 跨平台开发** · 在 Android 上为文字、图片和视频消息分别估算行高，减少 FlashList 首次加载时的跳动。在 iOS 上修复切换输入法后键盘遮挡输入框的问题。
 - **图片与视频生成** · 完善生成任务的重试和恢复流程，合并状态轮询。5 张插画同时生成时，浏览器 60 秒内的轮询请求从 **105 次降至 20 次，减少约 81%**。这是使用本地生产构建和模拟后端，分别运行 3 轮 Playwright 测试所得的中位数。
 - **跨标签页通知** · 用 Web Locks 和 BroadcastChannel 让同一账号的多个标签页共享一条通知连接。持有连接的标签页关闭后，其他标签页可以接管。
 
@@ -39,7 +40,7 @@
 
 ## 其他技术与兴趣
 
-- **Web 与移动端** · Vue、Nuxt、React Native、TanStack Query、Tailwind CSS、Vite
+- **Web 与移动端** · Vue、Nuxt、React Native、FlashList、TanStack Query、Tailwind CSS、Vite
 - **后端与数据** · NestJS、Express、Bun、PostgreSQL、MySQL、MongoDB、Redis、Prisma、Drizzle、tRPC
 - **部署与交付** · Docker、Linux、GitHub Actions、Vercel、AWS
 - **业余兴趣** · Solidity 与 Foundry、智能家居自动化、组装电脑
