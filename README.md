@@ -2,6 +2,8 @@
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:41B883,100:7C3AED&text=Hi%2C%20I%27m%20Tree&fontColor=ffffff&fontSize=50&fontAlignY=36&desc=AI%20Applications%20%C2%B7%20Full-Stack%20TypeScript&descSize=18&descAlignY=58&animation=fadeIn" alt="Hi, I'm Tree — AI applications and full-stack TypeScript" />
 </p>
 
+<p align="center"><strong>English</strong> · <a href="https://github.com/tree-lock/tree-lock/blob/main/README.zh-CN.md">简体中文</a></p>
+
 <p align="center">
   <a href="mailto:xmolan0718@gmail.com"><img src="https://img.shields.io/badge/Email-xmolan0718%40gmail.com-41B883?style=flat-square&logo=gmail&logoColor=white" alt="Email Tree at xmolan0718@gmail.com" /></a>
   <img src="https://komarev.com/ghpvc/?username=tree-lock&style=flat-square&color=7C3AED&label=Profile+Views" alt="profile views" />
